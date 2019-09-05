@@ -5,7 +5,10 @@ This is just a demonstration. Please see the ReadMe.md file.
 ## Markdown Help and Cheat Sheets
 
 - [Markdown Guide](https://www.markdownguide.org/)
-- [Markdown Cheat Sheet]()
+- [Markdown Cheat Sheet](https://github.com/20028773/git-commands/wiki/Home)
+- [Markdown - from the 'inventor'](https://daringfireball.net/projects/markdown/)
+
+- Adrian's Version of this Wiki is at [here](https://github.com/PWA-GouldA/git-commands/wiki)
 
 # Sample Markdown
 
