@@ -2,6 +2,11 @@
 
 This is just a demonstration. Please see the ReadMe.md file.
 
+## Markdown Help and Cheat Sheets
+
+- [Markdown Guide](https://www.markdownguide.org/)
+- [Markdown Cheat Sheet]()
+
 # Sample Markdown
 
 ## Heading 2
